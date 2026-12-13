@@ -7,13 +7,25 @@ return {
 
   opts = {
     keymap = {
+      -- coc.nvim compatible keymaps
+      ["<C-space>"] = { "show", "show_documentation", "hide_documentation" }, -- coc#refresh
+      ["<C-n>"] = { "select_next", "fallback" },
+      ["<C-p>"] = { "select_prev", "fallback" },
+      ["<C-e>"] = { "cancel", "fallback" },
+      ["<C-y>"] = { "select_and_accept", "fallback" },
+      ["<Up>"] = { "select_prev", "fallback" },
+      ["<Down>"] = { "select_next", "fallback" },
+      -- coc.nvim's recommended <Tab>/<S-Tab>/<CR> mappings
       ["<Tab>"] = { "select_next", "snippet_forward", "fallback" },
       ["<S-Tab>"] = { "select_prev", "snippet_backward", "fallback" },
+      ["<CR>"] = { "accept", "fallback" },
     },
 
     -- (Default) Only show the documentation popup when manually triggered
     completion = {
       documentation = { auto_show = false },
+      -- Like coc.nvim: first item selected, and navigating inserts the item
+      list = { selection = { preselect = true, auto_insert = true } },
       menu = {
         draw = {
           columns = { { "kind_icon" }, { "label", "label_description", gap = 1 }, { "kind" } },

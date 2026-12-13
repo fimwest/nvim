@@ -7,3 +7,6 @@ map({ "n", "v" }, ";", ":")
 map({ "n", "v" }, "H", "0")
 map({ "n", "v" }, "L", "$")
 map("v", "Y", '"+y')
+
+vim.keymap.del("n", "<C-Up>")
+vim.keymap.del("n", "<C-Down>")
