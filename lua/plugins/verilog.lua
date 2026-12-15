@@ -1,12 +1,9 @@
 return {
-  {
-    'vhda/verilog_systemverilog.vim',
-    --ft = { "verilog", "systemverilog", "verilog_systemverilog" },
-    ft = { "verilog_systemverilog" },
-  },
-  {
-    "hudson-trading/slang-server.nvim",
-  },
+  -- {
+  --   'vhda/verilog_systemverilog.vim',
+  --   --ft = { "verilog", "systemverilog", "verilog_systemverilog" },
+  --   ft = { "verilog_systemverilog" },
+  -- },
 
   {
     'HonkW93/automatic-verilog',
